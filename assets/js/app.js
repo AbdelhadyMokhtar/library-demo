@@ -466,10 +466,10 @@
       var printCost = st.copies * st.size.rate, total = printCost + st.bind.rate;
       if (anim) animNum(tot, total); else tot.textContent = total.toLocaleString("en-US");
       if (out) out.textContent = st.copies;
-      var c = tCalc("msgHdr") + "\n" +
-        "• " + tCalc("sizeL") + ": " + st.size.label + " × " + st.copies + " = " + printCost + " " + tCalc("unit") + "\n" +
-        "• " + tCalc("bindL") + ": " + st.bind.label + (st.bind.rate ? " (+" + st.bind.rate + ")" : "") + "\n" +
-        tCalc("totalL") + ": " + total + " " + tCalc("unit");
+      var c = lab(box, "msg-hdr") + "\n" +
+        "• " + lab(box, "size-l") + ": " + st.size.label + " × " + st.copies + " = " + printCost + " " + lab(box, "unit") + "\n" +
+        "• " + lab(box, "bind-l") + ": " + st.bind.label + (st.bind.rate ? " (+" + st.bind.rate + ")" : "") + "\n" +
+        lab(box, "total-l") + ": " + total + " " + lab(box, "unit");
       if (cta) cta.href = waLink(c);
     }
     if (inp) inp.addEventListener("input", function () { st.copies = parseInt(inp.value, 10) || 1; render(true); });
