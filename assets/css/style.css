@@ -255,3 +255,10 @@ html.lock{overflow:hidden}
   .phead{padding:var(--s4) 0 var(--s3)}
   .foot .cols{grid-template-columns:1fr}
 }
+
+/* ---------- demo badge (honesty marker) ---------- */
+.hero-top{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.demo-badge{display:inline-flex;align-items:center;gap:6px;background:var(--brick);color:#fff;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:4px 10px;border-radius:999px;box-shadow:0 4px 12px rgba(180,85,58,.25)}
+.demo-badge::before{content:"";width:6px;height:6px;border-radius:50%;background:#fff;opacity:.85}
+.demo-line{font-size:12px;line-height:1.7;color:var(--muted);margin-top:8px;max-width:36ch}
+@media(max-width:680px){.demo-badge{font-size:10px;padding:3px 9px}}
