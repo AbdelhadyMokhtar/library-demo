@@ -34,7 +34,8 @@
     "svcHd": "Quick services",
     "svcFt": "No queue for printing: send the file on WhatsApp and collect it ready.",
     "b1": "School deliveries",
-    "b2": "Official company invoices"
+    "b2": "Official company invoices",
+    "demoBadge": "Demo"
   },
   "cats": [
     {
@@ -409,7 +410,8 @@
     "linksH": "Pages",
     "contactH": "Contact",
     "rights": "All rights reserved",
-    "demo": "Demo site — sample data"
+    "demo": "Demo site — sample data",
+    "demoNote": "This is a demo of the site idea — prices and data are sample."
   },
   "home": {
     "searchPh": "Search a product…",
