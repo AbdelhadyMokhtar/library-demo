@@ -1,71 +1,140 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>دراسة حالة — موقع مكتبة دريم (ديمو)</title>
-<meta name="description" content="إزاي اتبنى موقع مكتبة دريم: كتالوج أدوات مدرسية ومكتبية، أسعار خدمات الطباعة، وطلبات الجملة للمدارس والشركات.">
+<title>مكتبة دريم — ديمو | عرض الموقع</title>
+<meta name="description" content="عرض موقع مكتبة دريم (نسخة تجريبية): كتالوج بأسعار معلنة، سلة طلب، ورسالة واتساب واحدة بكل الأصناف والإجمالي.">
+<meta property="og:title" content="مكتبة دريم — ديمو | عرض الموقع">
+<meta property="og:description" content="موقع مكتبة: كتالوج بأسعار معلنة، سلة، ورسالة واتساب واحدة بكل الطلب. نسخة تجريبية.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23FBF7EE'/%3E%3Crect x='6' y='6' width='20' height='20' fill='none' stroke='%2314392E' stroke-width='2'/%3E%3Cpath d='M12 11h8M12 16h8M12 21h5' stroke='%23B4553A' stroke-width='2'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="assets/css/style.css?v=4">
-</head><body>
-<div class="bulk">بنستقبل طلبات المدارس والشركات بالجملة — فاتورة رسمية وتوصيل.</div>
-<header class="top"><div class="wrap">
+<style>
+  .cs-wrap{width:min(1000px,calc(100% - 32px));margin:0 auto}
+  .cs-top{border-bottom:1px solid var(--line);background:var(--surface)}
+  .cs-top .cs-wrap{display:flex;align-items:center;gap:14px;min-height:70px}
+  .cs-top .brand{margin-inline-end:auto}
+  .cs-hero{padding:56px 0 44px;background:
+    radial-gradient(700px 340px at 88% -10%,rgba(20,57,46,.08),transparent 70%)}
+  .cs-eyebrow{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--brick)}
+  .cs-hero .cs-wrap{display:grid;grid-template-columns:1.08fr .92fr;gap:44px;align-items:center}
+  .cs-hero h1{font-family:var(--h);font-size:clamp(26px,3.2vw,38px);line-height:1.35;margin:14px 0 0;max-width:27ch}
+  .cs-hero-card{background:var(--g700);color:var(--cream);border-radius:16px;overflow:hidden;box-shadow:0 24px 50px -30px rgba(10,33,26,.6)}
+  .cs-hero-card .hd{display:flex;justify-content:space-between;align-items:center;background:var(--g800);padding:12px 18px;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:#C9D8D0}
+  .cs-hero-card .hd .num{font-family:var(--h);font-size:15px;color:var(--cream);letter-spacing:0}
+  .cs-hero-card .row{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:14px 18px;border-bottom:1px solid rgba(255,255,255,.12);font-size:14px;color:#E7EFE9}
+  .cs-hero-card .row b{font-family:var(--h);font-size:19px;color:#fff}
+  .cs-hero-card .ft{padding:14px 18px;font-size:12.5px;color:#C9D8D0;line-height:1.7}
+  .cs-hero h1 em{font-style:normal;color:var(--brick)}
+  .cs-lead{margin-top:16px;font-size:17.5px;line-height:1.9;color:var(--muted);max-width:54ch}
+  .cs-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+  .cs-note{margin-top:14px;font-size:12.5px;color:var(--muted)}
+  .cs-sec{padding:44px 0;border-top:1px solid var(--line)}
+  .cs-sec h2{font-family:var(--h);font-size:clamp(21px,2.6vw,28px);margin:0 0 6px}
+  .cs-sec .sub{color:var(--muted);font-size:15px;margin:0 0 24px}
+  .cs-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .cs-card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px}
+  .cs-card b{display:block;font-size:15.5px;margin-bottom:8px}
+  .cs-card p{font-size:14px;line-height:1.8;color:var(--muted);margin:0}
+  .cs-num{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:rgba(180,85,58,.1);color:var(--brick);font-size:12.5px;font-weight:700;margin-bottom:10px}
+  .cs-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .cs-step{background:var(--g700);color:var(--cream);border-radius:14px;padding:20px}
+  .cs-step b{display:block;font-size:15.5px;margin-bottom:8px;color:#fff}
+  .cs-step p{font-size:14px;line-height:1.8;color:#DCE6DF;margin:0}
+  .cs-shots{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .cs-shot{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff;box-shadow:0 14px 30px -22px rgba(20,57,46,.45)}
+  .cs-shot img{display:block;width:100%;height:auto}
+  .cs-shot figcaption{padding:11px 14px;font-size:13px;color:var(--muted);border-top:1px solid var(--line)}
+  .cs-shot.wide{grid-column:1 / -1}
+  .cs-shot.wide img{max-height:520px;object-fit:cover;object-position:top}
+  .cs-facts{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:8px}
+  .cs-fact{border:1px solid var(--line);border-radius:14px;padding:18px;background:var(--surface)}
+  .cs-fact b{display:block;font-family:var(--h);font-size:19px;margin-bottom:6px}
+  .cs-fact span{font-size:13.5px;color:var(--muted);line-height:1.7}
+  .cs-foot{border-top:1px solid var(--line);background:var(--surface);padding:28px 0 36px;margin-top:10px}
+  .cs-foot .cs-wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;font-size:13px;color:var(--muted)}
+  @media(max-width:860px){
+    .cs-hero .cs-wrap{grid-template-columns:1fr;gap:26px}
+    .cs-hero-card{order:-1;max-width:420px}
+    .cs-grid,.cs-steps,.cs-facts{grid-template-columns:1fr}
+    .cs-shots{grid-template-columns:1fr}
+    .cs-hero{padding:40px 0 32px}
+    .cs-sec{padding:34px 0}
+  }
+</style>
+</head>
+<body>
+<header class="cs-top"><div class="cs-wrap">
   <a class="brand" href="index.html"><span class="mk">د</span><span><b>مكتبة دريم</b><span>مكتبة وخدمات طباعة</span></span></a>
-  <nav class="nav"><a href="index.html">الكتالوج</a><a href="services.html">الخدمات</a><a href="wholesale.html">الجملة</a><a href="contact.html">تواصل</a></nav>
-  <div class="top-end"><a class="tel num" dir="ltr" href="tel:+201159722749">+20 115 972 2749</a></div>
+  <span class="demo-badge">نسخة تجريبية</span>
+  <a class="tel num" dir="ltr" href="tel:+201159722749">+20 115 972 2749</a>
 </div></header>
-<main class="wrap" style="max-width:840px;padding:34px 0 10px">
-<a href="index.html" style="color:var(--brick);font-weight:700;font-size:14px">→ رجوع للكتالوج</a>
-<h1 style="font-size:clamp(26px,3.6vw,40px);margin-top:12px">دراسة حالة — موقع «مكتبة دريم»</h1>
-<p style="margin-top:10px;color:var(--muted)">موقع تجريبي لمكتبة في الشارع بتبيع أدوات مدرسية ومكتبية وبتقدّم خدمات طباعة وتصوير وتجليد. الهدف: العميل يعرف السعر والخدمة قبل ما ييجي المكتبة، والطلب يتم على واتساب.</p>
-<div style="display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:26px 0;padding:16px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
-  <div><small style="font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)">النوع</small><b style="display:block;font-size:14px;margin-top:4px">مكتبة وأدوات مكتبية</b></div>
-  <div><small style="font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)">الصفحات</small><b style="display:block;font-size:14px;margin-top:4px">5 صفحات + الحالة</b></div>
-  <div><small style="font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)">الدور</small><b style="display:block;font-size:14px;margin-top:4px">الفكرة والمحتوى</b></div>
-  <div><small style="font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)">الحالة</small><b style="display:block;font-size:14px;margin-top:4px">ديمو — بيانات تجريبية</b></div>
-</div>
-<section style="padding:20px 0;border-bottom:1px solid var(--line)">
-<h2 style="font-size:22px">01 الفكرة</h2>
-<p style="margin-top:10px">المكتبات في الشارع بتشتغل على واتساب: حد يسأل «عندك كراسات 60 ورقة؟» وحد تاني يسأل «تطبعوا كام ورقة؟». الموقع هنا بيجاوب السؤالين من غير مكالمة: كتالوج بسعر كل منتج ووحدة بيعه، وقايمة خدمات بسعر الطباعة والتصوير والتجليد، وزر طلب على واتساب بيروح بالاسم والسعر.</p>
-</section>
-<section style="padding:20px 0;border-bottom:1px solid var(--line)">
-<h2 style="font-size:22px">02 لمين الموقع</h2>
-<p style="margin-top:10px">مكتبة أو محل أدوات مكتبية في شارع فيه مدارس: بيبيع أدوات مدرسية ومكتبية وكتب وملازم، وبيطبع ويصوّر ويجلّد. وعنده كمان طلبات جملة من مدارس وشركات في بداية العام.</p>
-</section>
-<section style="padding:20px 0;border-bottom:1px solid var(--line)">
-<h2 style="font-size:22px">03 الصفحات</h2>
-<ul style="margin-top:10px;padding-inline-start:20px;font-size:15.5px">
-<li><b>الكتالوج:</b> 22 منتج في 3 أقسام (أدوات مدرسية، أدوات مكتبية، كتب وملازم)، بحث فوري، ووحدة بيع على كل منتج.</li>
-<li><b>الخدمات:</b> طباعة أبيض وأسود وألوان، تصوير، تجليد حلزوني وحراري، وتغليف كتب — بسعر الوحدة.</li>
-<li><b>الجملة:</b> صفحة مخصوصة لطلبات المدارس والشركات: عرض سعر مكتوب، فاتورة رسمية، وتوصيل.</li>
-<li><b>عن المكتبة:</b> الحكاية وتلات مبادئ.</li>
-<li><b>تواصل:</b> العنوان والمواعيد وأسئلة متكررة.</li>
-<li><b>دراسة الحالة:</b> الصفحة اللي بتقراها دي.</li>
-</ul>
-</section>
-<section style="padding:20px 0;border-bottom:1px solid var(--line)">
-<h2 style="font-size:22px">04 قرارات التصميم</h2>
-<ul style="margin-top:10px;padding-inline-start:20px;font-size:15.5px">
-<li><b>أخضر غامق + كريمي:</b> إحساس مكتبة وورق، والطوبي (brick) للأسعار والأزرار عشان تبان من غير ما تزعّق.</li>
-<li><b>خط عربي بمدّات:</b> El Messiri للعناوين، وIBM Plex Sans Arabic للنص — مقروء على الموبايل.</li>
-<li><b>قايمة أقسام على الجنب:</b> بدل شرايط فوق، عشان الأقسام تفضل ظاهرة وأنت بتدوّر (وبتتحول لشرايط على الموبايل).</li>
-<li><b>الخدمات فوق في الهيرو:</b> أهم حاجة المكتبة بيتبعت عليها سؤال هي «الطباعة بكام»، فالسعر ظاهر قبل أي حاجة.</li>
-<li><b>سطر الجملة فوق الموقع كله:</b> عشان صاحب المكتبة يوريه للمدارس من أول نظرة.</li>
-<li><b>صور المنتجات SVG:</b> رسومات بسيطة بنفس اللون، مفيش صور من النت.</li>
-</ul>
-</section>
-<section style="padding:20px 0;border-bottom:1px solid var(--line)">
-<h2 style="font-size:22px">05 إزاي اتبنى</h2>
-<p style="margin-top:10px">HTML و CSS و JavaScript بدون فريموورك، على GitHub Pages. المنتجات والخدمات في ملفي محتوى (عربي وإنجليزي)، والبحث والفلترة بيشتغلوا في المتصفح من غير سيرفر. رقم الواتساب في الديمو هو رقم صاحب الموقع، وبيتغير لرقم المكتبة في سطر واحد.</p>
-<div style="border:1px solid var(--line);border-radius:5px;padding:12px;margin-top:14px;font-size:14px;background:#fff">الكود اتبنى بمساعدة أدوات ذكاء اصطناعي، والقرارات (الفكرة، السوق، تجربة المستخدم، المحتوى) هي شغلي.</div>
-</section>
-<section style="padding:20px 0">
-<h2 style="font-size:22px">06 اللي مش موجود</h2>
-<ul style="margin-top:10px;padding-inline-start:20px;font-size:15.5px">
-<li>المنتجات والأسعار تجريبية لحد ما تتظبط على مخزون المكتبة الحقيقي.</li>
-<li>مفيش سلة ولا دفع أونلاين: الطلب على واتساب والدفع في المكتبة أو عند الاستلام.</li>
-<li>مفيش رفع ملفات للطباعة من الموقع: الملف بيتبعت على واتساب، وده أسهل للعميل والمكتبة.</li>
-<li>مفيش صور فوتوغرافية للمنتجات، عشان لسه مفيش صور من المحل.</li>
-</ul>
-</section>
-<p style="padding:10px 0 30px"><a class="btn" href="index.html">شوف الكتالوج</a></p>
+
+<main>
+  <section class="cs-hero"><div class="cs-wrap">
+    <div>
+      <span class="cs-eyebrow">عرض للعميل</span>
+      <h1>موقع لمكتبتك: الكتالوج والأسعار والسلة في <em>مكان واحد</em></h1>
+      <p class="cs-lead">دي نسخة تجريبية من موقع مكتبة دريم. الفكرة إن العميل يشوف المنتج وسعره، يجمع اللي عايزه، ويبعت الطلب كله في رسالة واتساب واحدة — بدل ما تسأل وتستنى وترد على كل واحد لوحده.</p>
+      <div class="cs-cta">
+        <a class="btn" href="index.html">افتح الديمو</a>
+        <a class="btn btn-o" href="https://wa.me/201159722749?text=%D8%B4%D9%81%D8%AA%20%D8%AF%D9%8A%D9%85%D9%88%20%D9%85%D9%83%D8%AA%D8%A8%D8%A9%20%D8%AF%D8%B1%D9%8A%D9%85" target="_blank" rel="noopener">كلمني على واتساب</a>
+      </div>
+      <p class="cs-note">نسخة تجريبية — الأسماء والأسعار والبيانات كلها توضيحية وبتتغير بأسعارك إنت.</p>
+    </div>
+    <div class="cs-hero-card">
+      <div class="hd"><span>الديمو في سطور</span></div>
+      <div class="row"><span>منتج في الكتالوج</span><b class="num">22</b></div>
+      <div class="row"><span>أقسام (مدرسي / مكتبي / ملازم)</span><b class="num">3</b></div>
+      <div class="row"><span>صفحات الموقع</span><b class="num">5</b></div>
+      <div class="ft">السلة بتبعت الطلب كله على واتساب في رسالة واحدة</div>
+    </div>
+  </div></section>
+
+  <section class="cs-sec"><div class="cs-wrap">
+    <h2>المشكلة</h2>
+    <p class="sub">اللي بيحصل في المكتبة كل يوم على الواتساب.</p>
+    <div class="cs-grid">
+      <div class="cs-card"><span class="cs-num">1</span><b>كل سؤال بياخد رسالة</b><p>«عندك كراسات 60 ورقة؟» و«بتطبعوا كام ورقة؟» — العميل بيستنى الرد، وإنت بتعيد نفس الكلام كل يوم.</p></div>
+      <div class="cs-card"><span class="cs-num">2</span><b>مفيش سعر معلن</b><p>لما السعر مش مكتوب، الناس بتسأل عليه قبل أي حاجة. سطر سعر واحد بيوفر عشرة ردود.</p></div>
+      <div class="cs-card"><span class="cs-num">3</span><b>طلب المدرسة بيتبهدل</b><p>قايمة طويلة بتتبعت مقطّعة على رسايل، وتجمعها بالعافية عشان تطلع فاتورة.</p></div>
+    </div>
+  </div></section>
+
+  <section class="cs-sec"><div class="cs-wrap">
+    <h2>الحل</h2>
+    <p class="sub">تلات خطوات، والعميل بيخلص لوحده.</p>
+    <div class="cs-steps">
+      <div class="cs-step"><b>1. كتالوج</b><p>22 منتج في 3 أقسام، بحث فوري، وكل منتج بسعره ووحدة بيعه (علبة، رزمة، قطعة).</p></div>
+      <div class="cs-step"><b>2. سلة</b><p>العميل يزوّد ويقلل الكمية، والإجمالي بيتحسب لوحده — والسلة بتفضل محفوظة لو قفل الصفحة.</p></div>
+      <div class="cs-step"><b>3. رسالة واحدة</b><p>زرار واحد يبعت الأصناف والكميات والإجمالي في رسالة واتساب واحدة عليك.</p></div>
+    </div>
+  </div></section>
+
+  <section class="cs-sec"><div class="cs-wrap">
+    <h2>شوفه</h2>
+    <p class="sub">سكرين شوتس من الديمو الشغّال دلوقتي.</p>
+    <div class="cs-shots">
+      <figure class="cs-shot wide"><img src="shot-1-hero.jpg" alt="الصفحة الرئيسية لموقع مكتبة دريم" loading="lazy"><figcaption>الصفحة الرئيسية: الخدمات وأسعارها فوق على طول، والكتالوج تحتها.</figcaption></figure>
+      <figure class="cs-shot"><img src="shot-2-catalog.jpg" alt="كتالوج المنتجات بالأقسام والبحث" loading="lazy"><figcaption>الكتالوج: 22 منتج، الأقسام على الجنب، والبحث بيفلتر وإنت بتكتب.</figcaption></figure>
+      <figure class="cs-shot"><img src="shot-3-cart.jpg" alt="سلة الطلب مع الكميات والإجمالي" loading="lazy"><figcaption>السلة: الكميات والإجمالي، وزرار واحد يبعت الطلب على واتساب.</figcaption></figure>
+      <figure class="cs-shot"><img src="shot-4-mobile.jpg" alt="الموقع على الموبايل" loading="lazy"><figcaption>على الموبايل: نفس الحاجة، بزرار واتساب ثابت تحت.</figcaption></figure>
+    </div>
+  </div></section>
+
+  <section class="cs-sec"><div class="cs-wrap">
+    <h2>ليه سريع</h2>
+    <p class="sub">مفيش تطبيق تتعلمه، ومفيش حاجة تتركب على جهازك.</p>
+    <div class="cs-facts">
+      <div class="cs-fact"><b>صفحات ثابتة</b><span>مفيش قاعدة بيانات ولا تسجيل دخول — الصفحة بتفتح على طول.</span></div>
+      <div class="cs-fact"><b>كل حاجة في صفحة</b><span>الكتالوج والبحث والأسعار في صفحة واحدة، والتنقل بينها سريع.</span></div>
+      <div class="cs-fact"><b>شغال على الموبايل</b><span>أغلب الطلبات بتيجي من التليفون، والصفحة متظبطة عليه من الأول.</span></div>
+    </div>
+  </div></section>
 </main>
-<footer class="foot"><div class="wrap"><div class="base"><span>© 2026 مكتبة دريم — كل الحقوق محفوظة</span><span>موقع ديمو — بيانات تجريبية</span></div></div></footer>
+
+<footer class="cs-foot"><div class="cs-wrap">
+  <span>مكتبة دريم — ديمو. الأسعار والبيانات توضيحية.</span>
+  <span class="num" dir="ltr">+20 115 972 2749</span>
+  <a href="index.html" style="color:var(--brick);font-weight:700">ارجع للكتالوج</a>
+</div></footer>
 </body></html>
