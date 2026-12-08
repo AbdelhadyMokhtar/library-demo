@@ -9,22 +9,52 @@
   var NAV = ["home", "services", "wholesale", "about", "contact"];
 
   var ART = {
-    notebook: '<svg viewBox="0 0 40 40" aria-hidden="true"><rect x="9" y="6" width="22" height="28" rx="2"/><path d="M15 6v28M19 14h8M19 20h8"/></svg>',
-    pen: '<svg viewBox="0 0 40 40" aria-hidden="true"><path d="M12 28l3-8 12-12 5 5-12 12z"/><path d="M15 20l5 5M27 8l5 5"/></svg>',
-    colors: '<svg viewBox="0 0 40 40" aria-hidden="true"><rect x="7" y="14" width="26" height="14" rx="2"/><path d="M13 14v-4M20 14v-5M27 14v-4M7 21h26"/></svg>',
-    ruler: '<svg viewBox="0 0 40 40" aria-hidden="true"><rect x="5" y="16" width="30" height="9" rx="1"/><path d="M12 16v4M18 16v5M24 16v4M30 16v5"/></svg>',
-    scissors: '<svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="12" cy="28" r="3.5"/><circle cx="12" cy="12" r="3.5"/><path d="M15 26L32 9M15 14l17 17"/></svg>',
-    eraser: '<svg viewBox="0 0 40 40" aria-hidden="true"><rect x="10" y="16" width="20" height="12" rx="2" transform="rotate(-20 20 22)"/><path d="M14 26l14-6"/></svg>',
-    folder: '<svg viewBox="0 0 40 40" aria-hidden="true"><path d="M6 12h11l3 4h14v18H6z"/><path d="M6 20h28"/></svg>',
-    pouch: '<svg viewBox="0 0 40 40" aria-hidden="true"><path d="M8 14h24l-2 20H10z"/><path d="M14 14v-3a6 6 0 0 1 12 0v3"/></svg>',
-    paper: '<svg viewBox="0 0 40 40" aria-hidden="true"><rect x="8" y="6" width="24" height="28" rx="2"/><path d="M13 13h14M13 19h14M13 25h9"/></svg>',
-    stapler: '<svg viewBox="0 0 40 40" aria-hidden="true"><path d="M7 24h26v6H7z"/><path d="M9 24l6-9h16l-2 9"/></svg>',
-    clip: '<svg viewBox="0 0 40 40" aria-hidden="true"><path d="M15 24V13a5 5 0 0 1 10 0v13a3 3 0 0 1-6 0V15"/></svg>',
-    envelope: '<svg viewBox="0 0 40 40" aria-hidden="true"><rect x="6" y="11" width="28" height="18" rx="2"/><path d="M6 12l14 10 14-10"/></svg>',
-    marker: '<svg viewBox="0 0 40 40" aria-hidden="true"><path d="M16 30V16l8-8 6 6-8 8v8z"/><path d="M16 30h8"/></svg>',
-    book: '<svg viewBox="0 0 40 40" aria-hidden="true"><path d="M7 9h11a4 4 0 0 1 4 4v20a4 4 0 0 0-4-4H7z"/><path d="M33 9H22a4 4 0 0 0-4 4v20a4 4 0 0 1 4-4h11z"/></svg>'
+    notebook: '<svg viewBox="0 0 40 40" aria-hidden="true"><rect x="8" y="5" width="24" height="30" rx="3" fill="#14392E"/><rect x="12" y="8" width="17" height="24" rx="2" fill="#FBF7EE"/><rect x="15" y="13" width="11" height="1.8" rx=".9" fill="#B4553A"/><rect x="15" y="18" width="8" height="1.8" rx=".9" fill="#D6E4DC"/><rect x="15" y="23" width="10" height="1.8" rx=".9" fill="#D6E4DC"/><rect x="8" y="5" width="4" height="30" fill="#0F2E24"/></svg>',
+    pen: '<svg viewBox="0 0 40 40" aria-hidden="true"><path d="M25 6l9 9-17 17-9-9z" fill="#B4553A"/><path d="M25 6l9 9-4 4-9-9z" fill="#8E3F27"/><path d="M8 23l9 9-11 2z" fill="#14392E"/><rect x="14" y="24" width="8" height="2" rx="1" fill="#FBF7EE" transform="rotate(45 18 25)"/></svg>',
+    colors: '<svg viewBox="0 0 40 40" aria-hidden="true"><rect x="5" y="16" width="30" height="15" rx="3" fill="#14392E"/><rect x="10" y="7" width="5" height="14" rx="2" fill="#B4553A"/><rect x="18" y="5" width="5" height="16" rx="2" fill="#F2CBA9"/><rect x="26" y="8" width="5" height="13" rx="2" fill="#D6E4DC"/><rect x="5" y="24" width="30" height="3" fill="#0F2E24"/></svg>',
+    ruler: '<svg viewBox="0 0 40 40" aria-hidden="true"><rect x="4" y="15" width="32" height="10" rx="2" fill="#F2CBA9"/><rect x="9" y="15" width="1.8" height="5" fill="#14392E"/><rect x="15" y="15" width="1.8" height="7" fill="#14392E"/><rect x="21" y="15" width="1.8" height="5" fill="#14392E"/><rect x="27" y="15" width="1.8" height="7" fill="#14392E"/><rect x="4" y="15" width="32" height="2" fill="#B4553A"/></svg>',
+    scissors: '<svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="11" cy="29" r="4.5" fill="none" stroke="#14392E" stroke-width="3"/><circle cx="11" cy="11" r="4.5" fill="none" stroke="#14392E" stroke-width="3"/><path d="M15 26L33 8M15 14l18 18" stroke="#B4553A" stroke-width="3" stroke-linecap="round"/></svg>',
+    eraser: '<svg viewBox="0 0 40 40" aria-hidden="true"><rect x="9" y="14" width="22" height="13" rx="3" fill="#B4553A" transform="rotate(-18 20 20)"/><rect x="9" y="14" width="9" height="13" rx="3" fill="#F2CBA9" transform="rotate(-18 20 20)"/></svg>',
+    folder: '<svg viewBox="0 0 40 40" aria-hidden="true"><path d="M4 10h12l3 4h17v20H4z" fill="#14392E"/><path d="M8 17h24v13H8z" fill="#FBF7EE"/><rect x="12" y="21" width="16" height="1.8" rx=".9" fill="#B4553A"/><rect x="12" y="25" width="11" height="1.8" rx=".9" fill="#D6E4DC"/></svg>',
+    pouch: '<svg viewBox="0 0 40 40" aria-hidden="true"><path d="M8 13h24l-2 22H10z" fill="#B4553A"/><path d="M8 13h24l-.5 6H8.5z" fill="#8E3F27"/><rect x="15" y="4" width="10" height="9" rx="3" fill="none" stroke="#14392E" stroke-width="2.4"/></svg>',
+    paper: '<svg viewBox="0 0 40 40" aria-hidden="true"><rect x="7" y="4" width="26" height="32" rx="2" fill="#FBF7EE" stroke="#E4DCCB"/><rect x="12" y="11" width="16" height="2" rx="1" fill="#14392E"/><rect x="12" y="17" width="16" height="2" rx="1" fill="#D6E4DC"/><rect x="12" y="23" width="10" height="2" rx="1" fill="#D6E4DC"/><path d="M33 4v9h-9z" fill="#B4553A"/></svg>',
+    stapler: '<svg viewBox="0 0 40 40" aria-hidden="true"><path d="M5 24h30v6H5z" fill="#0F2E24"/><path d="M8 22l7-11h19l-3 11z" fill="#14392E"/><rect x="14" y="15" width="12" height="2.4" rx="1.2" fill="#F2CBA9"/></svg>',
+    clip: '<svg viewBox="0 0 40 40" aria-hidden="true"><path d="M14 26V13a6 6 0 0 1 12 0v14a4 4 0 0 1-8 0V16" fill="none" stroke="#B4553A" stroke-width="3.4" stroke-linecap="round"/></svg>',
+    envelope: '<svg viewBox="0 0 40 40" aria-hidden="true"><rect x="4" y="10" width="32" height="20" rx="2" fill="#FBF7EE" stroke="#E4DCCB"/><path d="M4 11l16 11 16-11" fill="none" stroke="#14392E" stroke-width="2.6" stroke-linejoin="round"/><rect x="4" y="10" width="32" height="3" fill="#B4553A"/></svg>',
+    marker: '<svg viewBox="0 0 40 40" aria-hidden="true"><path d="M16 31V17l8-9 7 6-8 9v8z" fill="#14392E"/><path d="M16 31h9v4h-9z" fill="#B4553A"/><path d="M24 8l7 6-3 3-7-6z" fill="#F2CBA9"/></svg>',
+    pencil: '<svg viewBox="0 0 40 40" aria-hidden="true"><path d="M28 5l7 7-20 20-9 2 2-9z" fill="#B4553A"/><path d="M28 5l7 7-4 4-7-7z" fill="#F2CBA9"/><path d="M6 34l2-9 9 9z" fill="#14392E"/><rect x="20" y="18" width="8" height="2.4" rx="1.2" fill="#FBF7EE" transform="rotate(-45 24 19)"/></svg>',
+    stack: '<svg viewBox="0 0 40 40" aria-hidden="true"><rect x="6" y="24" width="28" height="8" rx="2" fill="#0F2E24"/><rect x="9" y="17" width="28" height="8" rx="2" fill="#B4553A"/><rect x="5" y="10" width="26" height="8" rx="2" fill="#FBF7EE" stroke="#E4DCCB"/><rect x="9" y="13" width="12" height="1.6" rx=".8" fill="#14392E"/></svg>',
+    dictionary: '<svg viewBox="0 0 40 40" aria-hidden="true"><rect x="7" y="6" width="26" height="29" rx="3" fill="#0F2E24"/><rect x="11" y="6" width="18" height="29" fill="#FBF7EE"/><path d="M15 12h10M15 17h10M15 22h6" stroke="#B4553A" stroke-width="1.8" stroke-linecap="round"/><rect x="7" y="6" width="4" height="29" fill="#14392E"/><path d="M27 6v9l-3-2-3 2V6z" fill="#B4553A"/></svg>',
+    atlas: '<svg viewBox="0 0 40 40" aria-hidden="true"><rect x="6" y="5" width="28" height="30" rx="3" fill="#14392E"/><circle cx="20" cy="20" r="9" fill="#D6E4DC"/><path d="M11 20h18M20 11c4 5 4 13 0 18M20 11c-4 5-4 13 0 18" stroke="#14392E" stroke-width="1.4" fill="none"/><rect x="6" y="5" width="3" height="30" fill="#0F2E24"/></svg>',
+    papers: '<svg viewBox="0 0 40 40" aria-hidden="true"><rect x="10" y="8" width="24" height="28" rx="2" fill="#E7DCC7"/><rect x="7" y="5" width="24" height="28" rx="2" fill="#FBF7EE" stroke="#E4DCCB"/><path d="M12 13h14M12 18h14M12 23h9" stroke="#14392E" stroke-width="1.6" stroke-linecap="round"/><circle cx="28" cy="27" r="4" fill="#B4553A"/></svg>',
+    file: '<svg viewBox="0 0 40 40" aria-hidden="true"><path d="M5 12h11l3 4h16v18H5z" fill="#B4553A"/><rect x="12" y="9" width="18" height="10" rx="2" fill="#FBF7EE" stroke="#E4DCCB"/><rect x="15" y="12" width="10" height="1.6" rx=".8" fill="#14392E"/></svg>',
+    book: '<svg viewBox="0 0 40 40" aria-hidden="true"><path d="M6 8h11a4 4 0 0 1 3 1.6A4 4 0 0 1 23 8h11v25H23a4 4 0 0 0-3 1.5A4 4 0 0 0 17 33H6z" fill="#14392E"/><path d="M9 12h8v17H9z" fill="#FBF7EE"/><path d="M23 12h8v17h-8z" fill="#FBF7EE"/><rect x="11" y="16" width="4" height="1.6" fill="#B4553A"/><rect x="25" y="16" width="4" height="1.6" fill="#B4553A"/></svg>'
   };
   function ic(a) { return ART[a] || ART.notebook; }
+  var VIS = '<svg class="vis-art" viewBox="0 0 520 296" role="img" aria-label="مكتبة دريم">' +
+    '<rect width="520" height="340" rx="10" fill="#F6EFE1"/>' +
+    '<circle cx="420" cy="72" r="86" fill="#D6E4DC" opacity=".55"/>' +
+    '<rect x="0" y="252" width="520" height="44" fill="#E7DCC7"/>' +
+    '<rect x="54" y="196" width="188" height="26" rx="6" fill="#14392E"/>' +
+    '<rect x="66" y="170" width="164" height="26" rx="6" fill="#B4553A"/>' +
+    '<rect x="58" y="144" width="180" height="26" rx="6" fill="#0F2E24"/>' +
+    '<rect x="86" y="96" width="124" height="48" rx="6" fill="#FBF7EE" stroke="#E4DCCB" stroke-width="2"/>' +
+    '<rect x="98" y="110" width="86" height="6" rx="3" fill="#14392E"/>' +
+    '<rect x="98" y="122" width="58" height="6" rx="3" fill="#B4553A"/>' +
+    '<rect x="286" y="120" width="150" height="102" rx="10" fill="#FFFDF9" stroke="#E4DCCB" stroke-width="2"/>' +
+    '<rect x="304" y="140" width="86" height="7" rx="3.5" fill="#14392E"/>' +
+    '<rect x="304" y="156" width="114" height="6" rx="3" fill="#D6E4DC"/>' +
+    '<rect x="304" y="170" width="98" height="6" rx="3" fill="#D6E4DC"/>' +
+    '<rect x="304" y="190" width="52" height="16" rx="8" fill="#B4553A"/>' +
+    '<g transform="translate(352 40) rotate(7)"><rect width="128" height="44" rx="10" fill="#14392E"/><text x="64" y="28" text-anchor="middle" font-family="PlexAr,sans-serif" font-size="15" fill="#F2CBA9">أسعار معلنة</text></g>' +
+    "</svg>";
+  var TRUST = [
+    { i: '<svg viewBox="0 0 24 24"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="18" r="1.6"/><circle cx="17" cy="18" r="1.6"/></svg>', a: "توصيل", b: "طلبات المدارس والشركات" },
+    { i: '<svg viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/><path d="M9 12h7M9 16h5"/></svg>', a: "فاتورة رسمية", b: "للشركات والمدارس" },
+    { i: '<svg viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="13" rx="2"/><path d="M2 10h20M6 15h4"/></svg>', a: "دفع عند الاستلام", b: "كاش أو محفظة" }
+  ].map(function (x) { return '<div><span class="ic">' + x.i + '</span><span><b>' + x.a + '</b><small>' + x.b + "</small></span></div>"; }).join("");
+
+
   function t(p) { var a = p.split("."), v = data; for (var i = 0; i < a.length; i++) { if (v == null) return ""; v = v[a[i]]; } return v == null ? "" : v; }
   function esc(s) { return String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;"); }
   function wa(x) { return "https://wa.me/" + C.whatsapp + "?text=" + encodeURIComponent(x); }
@@ -40,8 +70,7 @@
     return parseFloat(String(v).replace(/[٠-٩]/g, function (d) { return ARD.indexOf(d); }).replace(/[^0-9.]/g, "")) || 0;
   }
   function fmt(n) {
-    var s = String(Math.round(n * 100) / 100);
-    return lang === "ar" ? s.replace(/[0-9]/g, function (d) { return ARD.charAt(+d); }) : s;
+    return String(Math.round(n * 100) / 100);
   }
   function cartGet() { try { return JSON.parse(localStorage.getItem(CK) || "[]"); } catch (e) { return []; } }
   function cartSet(v) { try { localStorage.setItem(CK, JSON.stringify(v)); } catch (e) {} }
@@ -140,11 +169,14 @@
     var foot = document.getElementById("site-foot");
     if (foot) {
       foot.innerHTML = '<div class="wrap"><div class="cols">' +
-        '<div><b style="font-family:var(--h);font-size:19px">' + esc(t("brand.nameAr")) + "</b>" +
-        '<p style="margin-top:8px;font-size:13.5px;color:#C3D2C9">' + esc(t("foot.about")) + "</p>" +
+        '<div><b style="font-family:var(--h);font-size:21px;color:var(--cream)">' + esc(t("brand.nameAr")) + "</b>" +
+        '<p class="about">' + esc(t("foot.about")) + "</p>" +
         '<span class="demo-tag">' + esc(t("foot.demo")) + "</span></div>" +
         '<div><h4>' + esc(t("foot.linksH")) + "</h4>" + NAV.map(function (k) { return '<a href="' + href(k) + '">' + esc(t("nav." + k)) + "</a>"; }).join("") +
         '<a href="case-study.html">' + (lang === "ar" ? "دراسة الحالة" : "Case study") + "</a></div>" +
+        '<div><h4>' + esc(t("services.h")) + "</h4>" + (t("services.items") || []).slice(0, 4).map(function (x) {
+          return '<a href="services.html">' + esc(x.t) + "</a>";
+        }).join("") + "</div>" +
         '<div><h4>' + esc(t("foot.contactH")) + "</h4>" +
         '<a class="num" dir="ltr" href="' + tel() + '">' + esc(C.phone || "") + "</a>" +
         '<a href="' + wa(t("js.waIntro")) + '" target="_blank" rel="noopener">WhatsApp</a>' +
@@ -167,17 +199,17 @@
       '<div class="art">' + ic(p.art) + "</div>" +
       '<div class="info"><span class="cat-l">' + esc(p.catL) + "</span><h3>" + esc(p.name) + "</h3>" +
       '<span class="u">' + esc(p.unit) + "</span>" +
-      '<div class="pf"><span class="pr num">' + esc(p.price) + " " + esc(t("js.egp")) + (p.old ? " <s>" + esc(p.old) + "</s>" : "") + "</span>" +
+      '<div class="pf"><span class="pr num">' + esc(p.price) + "<small>" + esc(t("js.egp")) + "</small>" + (p.old ? " <s>" + esc(p.old) + "</s>" : "") + "</span>" +
       '<div class="pf-b"><button class="add" type="button" data-add="p' + i + '" data-k="p" data-n="' + esc(p.name) + '" data-p="' + esc(p.price) + '" data-u="' + esc(p.unit) + '">' + esc(t("cart.add")) + "</button>" +
       '<a class="ord" href="' + wa(orderMsg(p)) + '" target="_blank" rel="noopener">' + esc(t("cta.order")) + "</a></div></div></div></article>";
   }
 
   function svcBlock() {
     return '<div class="svc-grid">' + (t("services.items") || []).map(function (s, k) {
-      return '<div class="svc"><div><div class="t">' + esc(s.t) + '</div><div class="d">' + esc(s.d) + "</div></div>" +
-        '<div class="pr num">' + esc(s.price) + ' <span style="font-family:var(--b);font-size:12px">' + esc(s.unit) + "</span></div>" +
+      return '<div class="svc"><div class="svc-top"><div class="t">' + esc(s.t) + '</div><div class="d">' + esc(s.d) + "</div></div>" +
+        '<div class="svc-f"><div class="pr num">' + esc(s.price) + " <span>" + esc(s.unit) + "</span></div>" +
         '<div class="svc-b"><button class="add" type="button" data-add="s' + k + '" data-k="s" data-n="' + esc(s.t) + '" data-p="' + esc(s.price) + '" data-u="' + esc(s.unit) + '">' + esc(t("cart.add")) + "</button>" +
-        '<a href="' + wa(svcMsg(s)) + '" target="_blank" rel="noopener">' + esc(t("cta.svcOrder")) + "</a></div></div>";
+        '<a href="' + wa(svcMsg(s)) + '" target="_blank" rel="noopener">' + esc(t("cta.svcOrder")) + "</a></div></div></div>";
     }).join("") + "</div>";
   }
 
@@ -193,12 +225,15 @@
       '<p class="lead">' + esc(t("hero.lead")) + "</p>" +
       '<div class="hero-actions"><a class="btn" href="#catalogue">' + esc(t("cta.all")) + "</a>" +
       '<a class="btn btn-o" href="services.html">' + esc(t("cta.seeServices")) + "</a></div>" +
-      '<p style="margin-top:16px;font-size:13.5px;color:var(--muted)">✓ ' + esc(t("hero.b1")) + " &nbsp;·&nbsp; ✓ " + esc(t("hero.b2")) + "</p></div>" +
+      '<div class="hero-points"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>' + esc(t("hero.b1")) + "</span>" +
+      '<span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>' + esc(t("hero.b2")) + "</span></div></div>" +
+      '<div class="hero-vis"><div class="vis-card">' + VIS + "</div>" +
       '<div class="svc-card"><div class="hd"><span>' + esc(t("hero.svcHd")) + "</span><span class=\"num\">" + esc(t("js.egp")) + "</span></div>" +
       svcs.slice(0, 4).map(function (s) {
         return '<div class="row"><span>' + esc(s.t) + "</span><b class=\"num\">" + esc(s.price) + "</b></div>";
-      }).join("") + '<div class="ft">' + esc(t("hero.svcFt")) + "</div></div>" +
+      }).join("") + '<div class="ft">' + esc(t("hero.svcFt")) + "</div></div></div>" +
       "</div></div></section>" +
+      '<section class="trust"><div class="wrap">' + TRUST + "</div></section>" +
       '<div class="wrap"><div class="cat" id="catalogue"><aside class="side"><h3>' + esc(t("js.catH")) + '</h3><div class="side-list" id="sideList">' + side + "</div>" +
       '<p class="side-note">' + esc(t("js.catNote")) + "</p></aside>" +
       '<div><div class="main-head"><div class="search"><input id="q" type="search" placeholder="' + esc(t("home.searchPh")) + '" aria-label="' + esc(t("home.searchPh")) + '"><button type="button" id="qBtn">' + esc(t("home.searchBtn")) + "</button></div>" +
