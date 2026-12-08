@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Dream Bookshop — school and office supplies, printing services",
-    "desc": "Dream Bookshop: school and office supplies, books and notebooks, plus printing, copying and binding. Published prices, orders on WhatsApp, and bulk orders for schools and companies."
+    "desc": "Dream Bookshop: school and office supplies, books and notebooks, plus printing, copying and binding. Published prices, orders on WhatsApp, and we take orders from schools and companies."
   },
   "brand": {
     "nameAr": "مكتبة دريم",
@@ -11,7 +11,7 @@
   "nav": {
     "home": "Catalogue",
     "services": "Services",
-    "wholesale": "Bulk",
+    "wholesale": "Schools & co",
     "about": "About",
     "contact": "Contact"
   },
@@ -24,17 +24,17 @@
     "seeServices": "See services"
   },
   "bulk": {
-    "text": "We take bulk orders from schools and companies — official invoices and delivery.",
-    "cta": "Request a bulk quote"
+    "text": "We take school and company orders in larger quantities — send us your list.",
+    "cta": "Send us your list"
   },
   "hero": {
     "kicker": "Bookshop and printing services",
     "h1": "Everything the school and the office need, <em>with the price on it</em>.",
-    "lead": "School and office supplies, books and notebooks, plus printing, copying and binding. Prices are published, orders go through WhatsApp, and schools and companies order in bulk.",
+    "lead": "School and office supplies, books and notebooks, plus printing, copying and binding. Prices are published, orders go through WhatsApp, and we take orders from schools and companies.",
     "svcHd": "Quick services",
     "svcFt": "No queue for printing: send the file on WhatsApp and collect it ready.",
-    "b1": "School deliveries",
-    "b2": "Official company invoices",
+    "b1": "School orders in quantity",
+    "b2": "Company orders in quantity",
     "demoBadge": "Demo"
   },
   "cats": [
@@ -328,16 +328,16 @@
   },
   "wholesale": {
     "h": "School and company orders",
-    "p": "We take bulk orders all year: exercise books, pens, printed notes and paper, with official invoices and delivery to the school or company.",
+    "p": "We take school and company orders all year: exercise books, pens, printed notes and paper. Send us your list and the details are arranged on WhatsApp.",
     "list": [
       "A written quote before anything is printed.",
-      "Delivery to schools and companies across Greater Cairo.",
+      "Orders from schools and companies across Greater Cairo.",
       "Back-to-school orders prepared within 48 hours.",
-      "Large print and copy runs at bulk rates."
+      "Large print and copy runs."
     ],
     "note": "Send the sizes and quantities on WhatsApp and we send the quote the same day.",
-    "cta": "Request a bulk quote",
-    "msg": "Hello, I would like a bulk quote from Dream Bookshop."
+    "cta": "Send us your list",
+    "msg": "Hello, I have an order for Dream Bookshop and would like the details."
   },
   "about": {
     "h": "About the shop",
@@ -354,8 +354,8 @@
         "d": "Printing and binding the same day."
       },
       {
-        "t": "School bulk",
-        "d": "A written quote and an official invoice."
+        "t": "School orders",
+        "d": "Larger orders, with details on WhatsApp."
       }
     ]
   },
@@ -364,7 +364,7 @@
     "p": "Call or message on WhatsApp; we reply within minutes during opening hours.",
     "addrH": "The shop",
     "addr": "Station Street — opposite the preparatory school",
-    "addrNote": "Collect from the shop, or delivery to schools and companies.",
+    "addrNote": "Collect from the shop; details on WhatsApp.",
     "phoneH": "Phone and WhatsApp",
     "phoneNote": "WhatsApp is fastest for orders and files.",
     "hoursH": "Opening hours",
@@ -385,12 +385,12 @@
         "a": "Yes. Send the PDF or image on WhatsApp with the size and quantity, and we confirm the price and the pickup time."
       },
       {
-        "q": "Do you issue invoices for schools?",
-        "a": "Yes, an official invoice in the school or company name, with a written quote before we start."
+        "q": "Do you take school and company orders?",
+        "a": "Yes, we take school and company orders in larger quantities; details are arranged on WhatsApp."
       },
       {
-        "q": "What does delivery cost?",
-        "a": "Within Greater Cairo delivery is charged by area; bulk orders have it set in the quote."
+        "q": "Do you serve Greater Cairo?",
+        "a": "Yes, we take orders from across Greater Cairo; details on WhatsApp."
       }
     ]
   },
@@ -398,7 +398,7 @@
     "waIntro": "Hello, I came from the Dream Bookshop website",
     "orderTpl": "Hello, I would like to order: {name} - {price} EGP ({unit}).",
     "svcTpl": "Hello, I would like details on the service: {name} - {price} EGP {unit}.",
-    "bulkTpl": "Hello, I would like a bulk quote from Dream Bookshop (school/company).",
+    "bulkTpl": "Hello, I have an order for Dream Bookshop (school/company).",
     "egp": "EGP",
     "results": "products",
     "noResults": "No product matches that name. Try another word or message us on WhatsApp.",
