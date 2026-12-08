@@ -1,418 +1,431 @@
 {
- "meta": {
-  "title": "Dream Bookshop — school and office supplies, printing services",
-  "desc": "Dream Bookshop: school and office supplies, books and notebooks, plus printing, copying and binding. Published prices, orders on WhatsApp, and bulk orders for schools and companies."
- },
- "brand": {
-  "nameAr": "مكتبة دريم",
-  "name": "DREAM",
-  "sub": "Bookshop and printing"
- },
- "nav": {
-  "home": "Catalogue",
-  "services": "Services",
-  "wholesale": "Bulk",
-  "about": "About",
-  "contact": "Contact"
- },
- "cta": {
-  "order": "Order on WhatsApp",
-  "wa": "WhatsApp us",
-  "call": "Call",
-  "svcOrder": "Order this service",
-  "all": "All products",
-  "seeServices": "See services"
- },
- "bulk": {
-  "text": "We take bulk orders from schools and companies — official invoices and delivery.",
-  "cta": "Request a bulk quote"
- },
- "hero": {
-  "kicker": "Bookshop and printing services",
-  "h1": "Everything the school and the office need, <em>with the price on it</em>.",
-  "lead": "School and office supplies, books and notebooks, plus printing, copying and binding. Prices are published, orders go through WhatsApp, and schools and companies order in bulk.",
-  "svcHd": "Quick services",
-  "svcFt": "No queue for printing: send the file on WhatsApp and collect it ready.",
-  "b1": "School deliveries",
-  "b2": "Official company invoices"
- },
- "cats": [
-  {
-   "id": "all",
-   "label": "All"
+  "meta": {
+    "title": "Dream Bookshop — school and office supplies, printing services",
+    "desc": "Dream Bookshop: school and office supplies, books and notebooks, plus printing, copying and binding. Published prices, orders on WhatsApp, and bulk orders for schools and companies."
   },
-  {
-   "id": "school",
-   "label": "School supplies"
+  "brand": {
+    "nameAr": "مكتبة دريم",
+    "name": "DREAM",
+    "sub": "Bookshop and printing"
   },
-  {
-   "id": "office",
-   "label": "Office supplies"
+  "nav": {
+    "home": "Catalogue",
+    "services": "Services",
+    "wholesale": "Bulk",
+    "about": "About",
+    "contact": "Contact"
   },
-  {
-   "id": "books",
-   "label": "Books and notebooks"
-  }
- ],
- "products": [
-  {
-   "art": "notebook",
-   "cat": "school",
-   "catL": "School supplies",
-   "name": "Exercise book 60 pages",
-   "unit": "pack of 10",
-   "price": "65",
-   "old": "",
-   "pop": true
+  "cta": {
+    "order": "Order on WhatsApp",
+    "wa": "WhatsApp us",
+    "call": "Call",
+    "svcOrder": "Order this service",
+    "all": "All products",
+    "seeServices": "See services"
   },
-  {
-   "art": "pen",
-   "cat": "school",
-   "catL": "School supplies",
-   "name": "Blue ballpoint pens",
-   "unit": "box of 12",
-   "price": "45",
-   "old": "",
-   "pop": true
+  "bulk": {
+    "text": "We take bulk orders from schools and companies — official invoices and delivery.",
+    "cta": "Request a bulk quote"
   },
-  {
-   "art": "pen",
-   "cat": "school",
-   "catL": "School supplies",
-   "name": "HB pencils",
-   "unit": "box of 12",
-   "price": "55",
-   "old": "",
-   "pop": false
+  "hero": {
+    "kicker": "Bookshop and printing services",
+    "h1": "Everything the school and the office need, <em>with the price on it</em>.",
+    "lead": "School and office supplies, books and notebooks, plus printing, copying and binding. Prices are published, orders go through WhatsApp, and schools and companies order in bulk.",
+    "svcHd": "Quick services",
+    "svcFt": "No queue for printing: send the file on WhatsApp and collect it ready.",
+    "b1": "School deliveries",
+    "b2": "Official company invoices"
   },
-  {
-   "art": "colors",
-   "cat": "school",
-   "catL": "School supplies",
-   "name": "Colour pencils, 24",
-   "unit": "box",
-   "price": "120",
-   "old": "140",
-   "pop": true
-  },
-  {
-   "art": "ruler",
-   "cat": "school",
-   "catL": "School supplies",
-   "name": "Ruler 30 cm",
-   "unit": "each",
-   "price": "12",
-   "old": "",
-   "pop": false
-  },
-  {
-   "art": "scissors",
-   "cat": "school",
-   "catL": "School supplies",
-   "name": "School scissors",
-   "unit": "each",
-   "price": "28",
-   "old": "",
-   "pop": false
-  },
-  {
-   "art": "eraser",
-   "cat": "school",
-   "catL": "School supplies",
-   "name": "Eraser",
-   "unit": "each",
-   "price": "6",
-   "old": "",
-   "pop": false
-  },
-  {
-   "art": "folder",
-   "cat": "school",
-   "catL": "School supplies",
-   "name": "A4 document wallet",
-   "unit": "pack of 10",
-   "price": "75",
-   "old": "",
-   "pop": false
-  },
-  {
-   "art": "pouch",
-   "cat": "school",
-   "catL": "School supplies",
-   "name": "Fabric pencil case",
-   "unit": "each",
-   "price": "45",
-   "old": "",
-   "pop": false
-  },
-  {
-   "art": "paper",
-   "cat": "office",
-   "catL": "Office supplies",
-   "name": "A4 paper — 80 gsm",
-   "unit": "ream of 500",
-   "price": "195",
-   "old": "",
-   "pop": true
-  },
-  {
-   "art": "paper",
-   "cat": "office",
-   "catL": "Office supplies",
-   "name": "A3 paper — 80 gsm",
-   "unit": "ream of 500",
-   "price": "380",
-   "old": "",
-   "pop": false
-  },
-  {
-   "art": "stapler",
-   "cat": "office",
-   "catL": "Office supplies",
-   "name": "Stapler + staples",
-   "unit": "set",
-   "price": "85",
-   "old": "",
-   "pop": false
-  },
-  {
-   "art": "clip",
-   "cat": "office",
-   "catL": "Office supplies",
-   "name": "Paper clips",
-   "unit": "box of 100",
-   "price": "25",
-   "old": "",
-   "pop": false
-  },
-  {
-   "art": "folder",
-   "cat": "office",
-   "catL": "Office supplies",
-   "name": "L-shaped file",
-   "unit": "dozen",
-   "price": "60",
-   "old": "",
-   "pop": true
-  },
-  {
-   "art": "envelope",
-   "cat": "office",
-   "catL": "Office supplies",
-   "name": "A4 envelopes",
-   "unit": "box of 100",
-   "price": "95",
-   "old": "",
-   "pop": false
-  },
-  {
-   "art": "marker",
-   "cat": "office",
-   "catL": "Office supplies",
-   "name": "Marker pen",
-   "unit": "each",
-   "price": "18",
-   "old": "",
-   "pop": false
-  },
-  {
-   "art": "notebook",
-   "cat": "books",
-   "catL": "Books and notebooks",
-   "name": "Notebook 96 pages",
-   "unit": "each",
-   "price": "30",
-   "old": "",
-   "pop": true
-  },
-  {
-   "art": "notebook",
-   "cat": "books",
-   "catL": "Books and notebooks",
-   "name": "Printed school notes",
-   "unit": "dozen",
-   "price": "240",
-   "old": "",
-   "pop": true
-  },
-  {
-   "art": "book",
-   "cat": "books",
-   "catL": "Books and notebooks",
-   "name": "English external workbook",
-   "unit": "book",
-   "price": "150",
-   "old": "",
-   "pop": false
-  },
-  {
-   "art": "book",
-   "cat": "books",
-   "catL": "Books and notebooks",
-   "name": "Arabic-English dictionary",
-   "unit": "book",
-   "price": "220",
-   "old": "",
-   "pop": false
-  },
-  {
-   "art": "book",
-   "cat": "books",
-   "catL": "Books and notebooks",
-   "name": "School atlas",
-   "unit": "book",
-   "price": "130",
-   "old": "",
-   "pop": false
-  },
-  {
-   "art": "notebook",
-   "cat": "books",
-   "catL": "Books and notebooks",
-   "name": "Teacher lesson planner",
-   "unit": "each",
-   "price": "75",
-   "old": "",
-   "pop": false
-  }
- ],
- "services": {
-  "h": "Services",
-  "p": "Printing, copying and binding — per page or per file, with the price up front.",
-  "note": "Send the file on WhatsApp with the size and quantity, and we confirm the price and the pickup time.",
-  "items": [
-   {
-    "t": "Black and white printing",
-    "d": "A4 — single page or more",
-    "price": "1",
-    "unit": "EGP / page",
-    "msg": "black and white printing"
-   },
-   {
-    "t": "Colour printing",
-    "d": "A4 — plain or glossy",
-    "price": "3",
-    "unit": "EGP / page",
-    "msg": "colour printing"
-   },
-   {
-    "t": "Document copying",
-    "d": "A4 — from the original or a file",
-    "price": "1",
-    "unit": "EGP / page",
-    "msg": "document copying"
-   },
-   {
-    "t": "Spiral binding",
-    "d": "Up to 100 pages, clear cover",
-    "price": "25",
-    "unit": "EGP / file",
-    "msg": "spiral binding"
-   },
-   {
-    "t": "Thermal binding",
-    "d": "Up to 200 pages",
-    "price": "35",
-    "unit": "EGP / file",
-    "msg": "thermal binding"
-   },
-   {
-    "t": "Book and notebook covering",
-    "d": "Clear adhesive cover",
-    "price": "15",
-    "unit": "EGP / book",
-    "msg": "book covering"
-   }
-  ]
- },
- "wholesale": {
-  "h": "School and company orders",
-  "p": "We take bulk orders all year: exercise books, pens, printed notes and paper, with official invoices and delivery to the school or company.",
-  "list": [
-   "A written quote before anything is printed.",
-   "Delivery to schools and companies across Greater Cairo.",
-   "Back-to-school orders prepared within 48 hours.",
-   "Large print and copy runs at bulk rates."
+  "cats": [
+    {
+      "id": "all",
+      "label": "All"
+    },
+    {
+      "id": "school",
+      "label": "School supplies"
+    },
+    {
+      "id": "office",
+      "label": "Office supplies"
+    },
+    {
+      "id": "books",
+      "label": "Books and notebooks"
+    }
   ],
-  "note": "Send the sizes and quantities on WhatsApp and we send the quote the same day.",
-  "cta": "Request a bulk quote",
-  "msg": "Hello, I would like a bulk quote from Dream Bookshop."
- },
- "about": {
-  "h": "About the shop",
-  "p": "Dream Bookshop: school and office supplies, books and notebooks, and printing — all in one place.",
-  "storyP": "Dream Bookshop opened in 2016 on Station Street. It started with school supplies only, then added printing and copying, and now prepares orders for schools and companies.",
-  "storyP2": "What sets it apart is that every price is written down, and orders go through WhatsApp, so you only visit the shop to collect.",
-  "vals": [
-   {
-    "t": "Published prices",
-    "d": "Every product and every service has a listed price."
-   },
-   {
-    "t": "Fast turnaround",
-    "d": "Printing and binding the same day."
-   },
-   {
-    "t": "School bulk",
-    "d": "A written quote and an official invoice."
-   }
-  ]
- },
- "contact": {
-  "h": "Contact",
-  "p": "Call or message on WhatsApp; we reply within minutes during opening hours.",
-  "addrH": "The shop",
-  "addr": "Station Street — opposite the preparatory school",
-  "addrNote": "Collect from the shop, or delivery to schools and companies.",
-  "phoneH": "Phone and WhatsApp",
-  "phoneNote": "WhatsApp is fastest for orders and files.",
-  "hoursH": "Opening hours",
-  "hours": [
-   {
-    "d": "Saturday — Thursday",
-    "t": "9am — 10pm"
-   },
-   {
-    "d": "Friday",
-    "t": "2pm — 10pm"
-   }
+  "products": [
+    {
+      "art": "notebook",
+      "cat": "school",
+      "catL": "School supplies",
+      "name": "Exercise book 60 pages",
+      "unit": "pack of 10",
+      "price": "65",
+      "old": "",
+      "pop": true
+    },
+    {
+      "art": "pen",
+      "cat": "school",
+      "catL": "School supplies",
+      "name": "Blue ballpoint pens",
+      "unit": "box of 12",
+      "price": "45",
+      "old": "",
+      "pop": true
+    },
+    {
+      "art": "pen",
+      "cat": "school",
+      "catL": "School supplies",
+      "name": "HB pencils",
+      "unit": "box of 12",
+      "price": "55",
+      "old": "",
+      "pop": false
+    },
+    {
+      "art": "colors",
+      "cat": "school",
+      "catL": "School supplies",
+      "name": "Colour pencils, 24",
+      "unit": "box",
+      "price": "120",
+      "old": "140",
+      "pop": true
+    },
+    {
+      "art": "ruler",
+      "cat": "school",
+      "catL": "School supplies",
+      "name": "Ruler 30 cm",
+      "unit": "each",
+      "price": "12",
+      "old": "",
+      "pop": false
+    },
+    {
+      "art": "scissors",
+      "cat": "school",
+      "catL": "School supplies",
+      "name": "School scissors",
+      "unit": "each",
+      "price": "28",
+      "old": "",
+      "pop": false
+    },
+    {
+      "art": "eraser",
+      "cat": "school",
+      "catL": "School supplies",
+      "name": "Eraser",
+      "unit": "each",
+      "price": "6",
+      "old": "",
+      "pop": false
+    },
+    {
+      "art": "folder",
+      "cat": "school",
+      "catL": "School supplies",
+      "name": "A4 document wallet",
+      "unit": "pack of 10",
+      "price": "75",
+      "old": "",
+      "pop": false
+    },
+    {
+      "art": "pouch",
+      "cat": "school",
+      "catL": "School supplies",
+      "name": "Fabric pencil case",
+      "unit": "each",
+      "price": "45",
+      "old": "",
+      "pop": false
+    },
+    {
+      "art": "paper",
+      "cat": "office",
+      "catL": "Office supplies",
+      "name": "A4 paper — 80 gsm",
+      "unit": "ream of 500",
+      "price": "195",
+      "old": "",
+      "pop": true
+    },
+    {
+      "art": "paper",
+      "cat": "office",
+      "catL": "Office supplies",
+      "name": "A3 paper — 80 gsm",
+      "unit": "ream of 500",
+      "price": "380",
+      "old": "",
+      "pop": false
+    },
+    {
+      "art": "stapler",
+      "cat": "office",
+      "catL": "Office supplies",
+      "name": "Stapler + staples",
+      "unit": "set",
+      "price": "85",
+      "old": "",
+      "pop": false
+    },
+    {
+      "art": "clip",
+      "cat": "office",
+      "catL": "Office supplies",
+      "name": "Paper clips",
+      "unit": "box of 100",
+      "price": "25",
+      "old": "",
+      "pop": false
+    },
+    {
+      "art": "folder",
+      "cat": "office",
+      "catL": "Office supplies",
+      "name": "L-shaped file",
+      "unit": "dozen",
+      "price": "60",
+      "old": "",
+      "pop": true
+    },
+    {
+      "art": "envelope",
+      "cat": "office",
+      "catL": "Office supplies",
+      "name": "A4 envelopes",
+      "unit": "box of 100",
+      "price": "95",
+      "old": "",
+      "pop": false
+    },
+    {
+      "art": "marker",
+      "cat": "office",
+      "catL": "Office supplies",
+      "name": "Marker pen",
+      "unit": "each",
+      "price": "18",
+      "old": "",
+      "pop": false
+    },
+    {
+      "art": "notebook",
+      "cat": "books",
+      "catL": "Books and notebooks",
+      "name": "Notebook 96 pages",
+      "unit": "each",
+      "price": "30",
+      "old": "",
+      "pop": true
+    },
+    {
+      "art": "notebook",
+      "cat": "books",
+      "catL": "Books and notebooks",
+      "name": "Printed school notes",
+      "unit": "dozen",
+      "price": "240",
+      "old": "",
+      "pop": true
+    },
+    {
+      "art": "book",
+      "cat": "books",
+      "catL": "Books and notebooks",
+      "name": "English external workbook",
+      "unit": "book",
+      "price": "150",
+      "old": "",
+      "pop": false
+    },
+    {
+      "art": "book",
+      "cat": "books",
+      "catL": "Books and notebooks",
+      "name": "Arabic-English dictionary",
+      "unit": "book",
+      "price": "220",
+      "old": "",
+      "pop": false
+    },
+    {
+      "art": "book",
+      "cat": "books",
+      "catL": "Books and notebooks",
+      "name": "School atlas",
+      "unit": "book",
+      "price": "130",
+      "old": "",
+      "pop": false
+    },
+    {
+      "art": "notebook",
+      "cat": "books",
+      "catL": "Books and notebooks",
+      "name": "Teacher lesson planner",
+      "unit": "each",
+      "price": "75",
+      "old": "",
+      "pop": false
+    }
   ],
-  "faqH": "Common questions",
-  "faq": [
-   {
-    "q": "Can you print from a file sent on WhatsApp?",
-    "a": "Yes. Send the PDF or image on WhatsApp with the size and quantity, and we confirm the price and the pickup time."
-   },
-   {
-    "q": "Do you issue invoices for schools?",
-    "a": "Yes, an official invoice in the school or company name, with a written quote before we start."
-   },
-   {
-    "q": "What does delivery cost?",
-    "a": "Within Greater Cairo delivery is charged by area; bulk orders have it set in the quote."
-   }
-  ]
- },
- "js": {
-  "waIntro": "Hello, I came from the Dream Bookshop website",
-  "orderTpl": "Hello, I would like to order: {name} - {price} EGP ({unit}).",
-  "svcTpl": "Hello, I would like details on the service: {name} - {price} EGP {unit}.",
-  "bulkTpl": "Hello, I would like a bulk quote from Dream Bookshop (school/company).",
-  "egp": "EGP",
-  "results": "products",
-  "noResults": "No product matches that name. Try another word or message us on WhatsApp.",
-  "catH": "Categories",
-  "catNote": "Prices in EGP and may change with suppliers. Sold-out items come off the catalogue."
- },
- "foot": {
-  "about": "Dream Bookshop — school and office supplies, books and printing. This site is a demo for the shop; products and prices are placeholders until they are set to the real stock.",
-  "linksH": "Pages",
-  "contactH": "Contact",
-  "rights": "All rights reserved",
-  "demo": "Demo site — sample data"
- },
- "home": {
-  "searchPh": "Search a product…",
-  "searchBtn": "Search"
- }
+  "services": {
+    "h": "Services",
+    "p": "Printing, copying and binding — per page or per file, with the price up front.",
+    "note": "Send the file on WhatsApp with the size and quantity, and we confirm the price and the pickup time.",
+    "items": [
+      {
+        "t": "Black and white printing",
+        "d": "A4 — single page or more",
+        "price": "1",
+        "unit": "EGP / page",
+        "msg": "black and white printing"
+      },
+      {
+        "t": "Colour printing",
+        "d": "A4 — plain or glossy",
+        "price": "3",
+        "unit": "EGP / page",
+        "msg": "colour printing"
+      },
+      {
+        "t": "Document copying",
+        "d": "A4 — from the original or a file",
+        "price": "1",
+        "unit": "EGP / page",
+        "msg": "document copying"
+      },
+      {
+        "t": "Spiral binding",
+        "d": "Up to 100 pages, clear cover",
+        "price": "25",
+        "unit": "EGP / file",
+        "msg": "spiral binding"
+      },
+      {
+        "t": "Thermal binding",
+        "d": "Up to 200 pages",
+        "price": "35",
+        "unit": "EGP / file",
+        "msg": "thermal binding"
+      },
+      {
+        "t": "Book and notebook covering",
+        "d": "Clear adhesive cover",
+        "price": "15",
+        "unit": "EGP / book",
+        "msg": "book covering"
+      }
+    ]
+  },
+  "wholesale": {
+    "h": "School and company orders",
+    "p": "We take bulk orders all year: exercise books, pens, printed notes and paper, with official invoices and delivery to the school or company.",
+    "list": [
+      "A written quote before anything is printed.",
+      "Delivery to schools and companies across Greater Cairo.",
+      "Back-to-school orders prepared within 48 hours.",
+      "Large print and copy runs at bulk rates."
+    ],
+    "note": "Send the sizes and quantities on WhatsApp and we send the quote the same day.",
+    "cta": "Request a bulk quote",
+    "msg": "Hello, I would like a bulk quote from Dream Bookshop."
+  },
+  "about": {
+    "h": "About the shop",
+    "p": "Dream Bookshop: school and office supplies, books and notebooks, and printing — all in one place.",
+    "storyP": "Dream Bookshop opened in 2016 on Station Street. It started with school supplies only, then added printing and copying, and now prepares orders for schools and companies.",
+    "storyP2": "What sets it apart is that every price is written down, and orders go through WhatsApp, so you only visit the shop to collect.",
+    "vals": [
+      {
+        "t": "Published prices",
+        "d": "Every product and every service has a listed price."
+      },
+      {
+        "t": "Fast turnaround",
+        "d": "Printing and binding the same day."
+      },
+      {
+        "t": "School bulk",
+        "d": "A written quote and an official invoice."
+      }
+    ]
+  },
+  "contact": {
+    "h": "Contact",
+    "p": "Call or message on WhatsApp; we reply within minutes during opening hours.",
+    "addrH": "The shop",
+    "addr": "Station Street — opposite the preparatory school",
+    "addrNote": "Collect from the shop, or delivery to schools and companies.",
+    "phoneH": "Phone and WhatsApp",
+    "phoneNote": "WhatsApp is fastest for orders and files.",
+    "hoursH": "Opening hours",
+    "hours": [
+      {
+        "d": "Saturday — Thursday",
+        "t": "9am — 10pm"
+      },
+      {
+        "d": "Friday",
+        "t": "2pm — 10pm"
+      }
+    ],
+    "faqH": "Common questions",
+    "faq": [
+      {
+        "q": "Can you print from a file sent on WhatsApp?",
+        "a": "Yes. Send the PDF or image on WhatsApp with the size and quantity, and we confirm the price and the pickup time."
+      },
+      {
+        "q": "Do you issue invoices for schools?",
+        "a": "Yes, an official invoice in the school or company name, with a written quote before we start."
+      },
+      {
+        "q": "What does delivery cost?",
+        "a": "Within Greater Cairo delivery is charged by area; bulk orders have it set in the quote."
+      }
+    ]
+  },
+  "js": {
+    "waIntro": "Hello, I came from the Dream Bookshop website",
+    "orderTpl": "Hello, I would like to order: {name} - {price} EGP ({unit}).",
+    "svcTpl": "Hello, I would like details on the service: {name} - {price} EGP {unit}.",
+    "bulkTpl": "Hello, I would like a bulk quote from Dream Bookshop (school/company).",
+    "egp": "EGP",
+    "results": "products",
+    "noResults": "No product matches that name. Try another word or message us on WhatsApp.",
+    "catH": "Categories",
+    "catNote": "Prices in EGP and may change with suppliers. Sold-out items come off the catalogue."
+  },
+  "foot": {
+    "about": "Dream Bookshop — school and office supplies, books and printing. This site is a demo for the shop; products and prices are placeholders until they are set to the real stock.",
+    "linksH": "Pages",
+    "contactH": "Contact",
+    "rights": "All rights reserved",
+    "demo": "Demo site — sample data"
+  },
+  "home": {
+    "searchPh": "Search a product…",
+    "searchBtn": "Search"
+  },
+  "cart": {
+    "h": "Your order",
+    "add": "Add to cart",
+    "added": "Added ✓",
+    "empty": "Your cart is empty — add products or services.",
+    "total": "Total",
+    "send": "Send order on WhatsApp",
+    "remove": "Remove",
+    "close": "Close",
+    "note": "We confirm the final total on WhatsApp before preparing the order.",
+    "msgHdr": "Hello, I'd like to order from Dream Bookshop:",
+    "msgTotal": "Total"
+  }
 }
