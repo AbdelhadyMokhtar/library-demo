@@ -76,7 +76,7 @@
       "pop": true
     },
     {
-      "art": "pen",
+      "art": "pencil",
       "cat": "school",
       "catL": "School supplies",
       "name": "HB pencils",
@@ -156,7 +156,7 @@
       "pop": true
     },
     {
-      "art": "paper",
+      "art": "papers",
       "cat": "office",
       "catL": "Office supplies",
       "name": "A3 paper — 80 gsm",
@@ -186,7 +186,7 @@
       "pop": false
     },
     {
-      "art": "folder",
+      "art": "file",
       "cat": "office",
       "catL": "Office supplies",
       "name": "L-shaped file",
@@ -216,7 +216,7 @@
       "pop": false
     },
     {
-      "art": "notebook",
+      "art": "stack",
       "cat": "books",
       "catL": "Books and notebooks",
       "name": "Notebook 96 pages",
@@ -226,7 +226,7 @@
       "pop": true
     },
     {
-      "art": "notebook",
+      "art": "papers",
       "cat": "books",
       "catL": "Books and notebooks",
       "name": "Printed school notes",
@@ -246,7 +246,7 @@
       "pop": false
     },
     {
-      "art": "book",
+      "art": "dictionary",
       "cat": "books",
       "catL": "Books and notebooks",
       "name": "Arabic-English dictionary",
@@ -256,7 +256,7 @@
       "pop": false
     },
     {
-      "art": "book",
+      "art": "atlas",
       "cat": "books",
       "catL": "Books and notebooks",
       "name": "School atlas",
