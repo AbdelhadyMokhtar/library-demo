@@ -325,3 +325,7 @@ html.lock{overflow:hidden}
   .p:hover .art svg{transform:none!important}
   .bump{animation:none!important}
 }
+
+/* mobile fix: the catalogue search input was clipped inside its 285px row at 390 */
+.search{display:flex;gap:8px}
+.search input{min-width:0;flex:1 1 auto;width:auto}
