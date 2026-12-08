@@ -213,6 +213,26 @@
     }).join("") + "</div>";
   }
 
+
+  function calcSection() {
+    var sizes = t("calc.opts") || [], binds = t("calc.binds") || [];
+    function opts(list, id) {
+      return '<div class="calc-opts" id="' + id + '">' + list.map(function (o, i) {
+        return '<button type="button" data-rate="' + o.rate + '" data-label="' + esc(o.label) + '"' + (i === 0 ? ' class="on"' : "") + ">" + esc(o.label) + "</button>";
+      }).join("") + "</div>";
+    }
+    return '<section class="calc" id="calc" data-msg-hdr="' + esc(t("calc.msgHdr")) + '" data-size-l="' + esc(t("calc.sizeL")) + '" data-bind-l="' + esc(t("calc.bindL")) + '" data-total-l="' + esc(t("calc.totalL")) + '" data-unit="' + esc(t("calc.unit")) + '"><div class="wrap"><div class="calc-in">' +
+      '<div class="calc-hd"><span class="eyebrow">' + esc(t("calc.kicker")) + "</span><h2>" + esc(t("calc.h")) + "</h2><p>" + esc(t("calc.p")) + "</p></div>" +
+      '<div class="calc-bd">' +
+      '<label class="calc-f"><span class="calc-l">' + esc(t("calc.copiesL")) + '<b class="num" id="pcCopiesOut">60</b></span>' +
+      '<input type="range" id="pcCopies" min="1" max="400" step="1" value="60" aria-label="' + esc(t("calc.copiesL")) + '"></label>' +
+      '<div class="calc-f"><span class="calc-l">' + esc(t("calc.sizeL")) + "</span>" + opts(sizes, "pcSize") + "</div>" +
+      '<div class="calc-f"><span class="calc-l">' + esc(t("calc.bindL")) + "</span>" + opts(binds, "pcBind") + "</div>" +
+      '<div class="calc-out"><span>' + esc(t("calc.totalL")) + '</span><b class="num" id="pcTotal">60</b><small>' + esc(t("calc.unit")) + "</small></div>" +
+      '<a class="btn btn-brick calc-cta" id="pcCta" href="#" target="_blank" rel="noopener">' + esc(t("calc.cta")) + "</a>" +
+      '<p class="calc-note">' + esc(t("calc.note")) + "</p>" +
+      "</div></div></div></section>";
+  }
   var R = {};
   R.home = function () {
     var cats = t("cats") || [], prods = t("products") || [], svcs = t("services.items") || [];
@@ -234,7 +254,7 @@
       }).join("") + '<div class="ft">' + esc(t("hero.svcFt")) + "</div></div></div>" +
       "</div></div></section>" +
       '<section class="trust"><div class="wrap">' + TRUST + "</div></section>" +
-      '<div class="wrap"><div class="cat" id="catalogue"><aside class="side"><h3>' + esc(t("js.catH")) + '</h3><div class="side-list" id="sideList">' + side + "</div>" +
+      calcSection() + '<div class="wrap"><div class="cat" id="catalogue"><aside class="side"><h3>' + esc(t("js.catH")) + '</h3><div class="side-list" id="sideList">' + side + "</div>" +
       '<p class="side-note">' + esc(t("js.catNote")) + "</p></aside>" +
       '<div><div class="main-head"><div class="search"><input id="q" type="search" placeholder="' + esc(t("home.searchPh")) + '" aria-label="' + esc(t("home.searchPh")) + '"><button type="button" id="qBtn">' + esc(t("home.searchBtn")) + "</button></div>" +
       '<span class="count" id="count">' + prods.length + " " + esc(t("js.results")) + "</span></div>" +
@@ -345,4 +365,138 @@
   document.addEventListener("keydown", function (e) { if (e.key === "Escape") cartOpen(false); });
 
   load();
+})();
+
+/* ================= PRO layer: reveal, count-up, print calculator ================= */
+(function () {
+  "use strict";
+  var C = window.CONFIG || {};
+  var RM = !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+  var STAG = ".p,.svc,.trust .wrap>div,.calc-opts button";
+  var CNT = ".svc-card .row b";
+
+  function toNum(v) {
+    return parseFloat(String(v).replace(/[٠-٩]/g, function (d) { return "٠١٢٣٤٥٦٧٨٩".indexOf(d); }).replace(/[^0-9.]/g, "")) || 0;
+  }
+  function animNum(el, to) {
+    if (!el) return;
+    if (RM) { el.textContent = to; return; }
+    var from = toNum(el.textContent);
+    if (from === to) { el.textContent = to; return; }
+    var t0 = performance.now(), D = 520;
+    el.classList.remove("bump"); void el.offsetWidth; el.classList.add("bump");
+    function step(now) {
+      var k = Math.min(1, (now - t0) / D), e = 1 - Math.pow(1 - k, 3);
+      el.textContent = Math.round(from + (to - from) * e).toLocaleString("en-US");
+      if (k < 1) requestAnimationFrame(step); else el.textContent = to.toLocaleString("en-US");
+    }
+    requestAnimationFrame(step);
+  }
+  function countUp(el) {
+    if (el.__c) return; el.__c = 1;
+    var raw = el.textContent.trim();
+    var m = raw.match(/^([^0-9٠-٩]*)([0-9٠-٩][0-9٠-٩,.]*)([^0-9]*)$/);
+    if (!m) return;
+    var pre = m[1], digits = m[2], suf = m[3], target = toNum(digits);
+    if (!isFinite(target) || target <= 0) return;
+    if (RM) { el.textContent = raw; return; }
+    var dec = (digits.split(".")[1] || "").length, t0 = performance.now(), D = 900;
+    function step(now) {
+      var k = Math.min(1, (now - t0) / D), e = 1 - Math.pow(1 - k, 3), v = target * e;
+      el.textContent = pre + (dec ? v.toFixed(dec) : Math.round(v).toLocaleString("en-US")) + suf;
+      if (k < 1) requestAnimationFrame(step); else el.textContent = raw;
+    }
+    el.textContent = pre + (dec ? (0).toFixed(dec) : "0") + suf;
+    requestAnimationFrame(step);
+  }
+
+  var io = ("IntersectionObserver" in window) ? new IntersectionObserver(function (es) {
+    es.forEach(function (en) {
+      if (!en.isIntersecting) return;
+      if (en.target.hasAttribute("data-cnt")) countUp(en.target);
+      else en.target.classList.add("in");
+      io.unobserve(en.target);
+    });
+  }, { rootMargin: "0px 0px -6% 0px", threshold: 0.06 }) : null;
+
+  function watch(el) {
+    if (!io) { el.classList.add("in"); if (el.hasAttribute("data-cnt")) countUp(el); return; }
+    io.observe(el);
+  }
+  var busy = false;
+  function enhance() {
+    if (busy) return; busy = true;
+    var root = document.querySelector("[data-render]") || document.body;
+    if (root) {
+      Array.prototype.forEach.call(root.querySelectorAll("section,.strip,.stats,.trustbar"), function (s) {
+        if (s.classList.contains("reveal") || s.closest(".hero")) return;
+        s.classList.add("reveal"); watch(s);
+      });
+      Array.prototype.forEach.call(root.querySelectorAll(STAG), function (el) {
+        if (el.classList.contains("reveal")) return;
+        var sibs = el.parentNode ? el.parentNode.children : [], idx = Array.prototype.indexOf.call(sibs, el);
+        el.classList.add("reveal");
+        el.style.setProperty("--d", Math.min(idx, 6) * 70 + "ms");
+        watch(el);
+      });
+      Array.prototype.forEach.call(root.querySelectorAll(CNT), function (el) {
+        if (el.hasAttribute("data-cnt")) return;
+        el.setAttribute("data-cnt", "1"); watch(el);
+      });
+    }
+    busy = false;
+  }
+
+  /* ---- print + binding calculator ---- */
+  function waLink(x) { return "https://wa.me/" + (C.whatsapp || "") + "?text=" + encodeURIComponent(x); }
+  function lab(box, k) { return box.getAttribute("data-" + k) || ""; }
+  function calc() {
+    var box = document.getElementById("calc");
+    if (!box || box.__w) return;
+    box.__w = 1;
+    var st = { copies: 60, size: null, bind: null };
+    var inp = document.getElementById("pcCopies"), out = document.getElementById("pcCopiesOut");
+    var tot = document.getElementById("pcTotal"), cta = document.getElementById("pcCta");
+    function picked(sel) {
+      var b = box.querySelector(sel + " button.on");
+      return b ? { rate: parseFloat(b.getAttribute("data-rate")) || 0, label: b.getAttribute("data-label") || "" } : { rate: 0, label: "" };
+    }
+    function render(anim) {
+      st.size = picked("#pcSize"); st.bind = picked("#pcBind");
+      var printCost = st.copies * st.size.rate, total = printCost + st.bind.rate;
+      if (anim) animNum(tot, total); else tot.textContent = total.toLocaleString("en-US");
+      if (out) out.textContent = st.copies;
+      var c = tCalc("msgHdr") + "\n" +
+        "• " + tCalc("sizeL") + ": " + st.size.label + " × " + st.copies + " = " + printCost + " " + tCalc("unit") + "\n" +
+        "• " + tCalc("bindL") + ": " + st.bind.label + (st.bind.rate ? " (+" + st.bind.rate + ")" : "") + "\n" +
+        tCalc("totalL") + ": " + total + " " + tCalc("unit");
+      if (cta) cta.href = waLink(c);
+    }
+    if (inp) inp.addEventListener("input", function () { st.copies = parseInt(inp.value, 10) || 1; render(true); });
+    box.addEventListener("click", function (e) {
+      var b = e.target.closest(".calc-opts button");
+      if (!b) return;
+      var grp = b.parentNode;
+      Array.prototype.forEach.call(grp.children, function (x) { x.classList.remove("on"); });
+      b.classList.add("on");
+      render(true);
+    });
+    render(false);
+  }
+
+  function boot() {
+    var host = document.querySelector("[data-render]");
+    if (host && !host.__mo) {
+      host.__mo = 1;
+      new MutationObserver(function () { setTimeout(function () { enhance(); calc(); }, 60); }).observe(host, { childList: true });
+    }
+    enhance(); calc();
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot);
+  else boot();
+  /* the renderer fetches JSON then paints: hook the fetch resolution too */
+  var iv = setInterval(function () {
+    var host = document.querySelector("[data-render]");
+    if (host && host.children.length) { clearInterval(iv); boot(); }
+  }, 80);
 })();

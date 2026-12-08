@@ -429,5 +429,42 @@
     "note": "We confirm the final total on WhatsApp before preparing the order.",
     "msgHdr": "Hello, I'd like to order from Dream Bookshop:",
     "msgTotal": "Total"
+  },
+  "calc": {
+    "kicker": "Print calculator",
+    "h": "Price your printing and binding before you come in",
+    "p": "Pick the sheet count, print type and binding. The price updates live and you can send it on WhatsApp.",
+    "copiesL": "Sheets",
+    "sizeL": "Print type",
+    "bindL": "Binding",
+    "totalL": "Estimated total",
+    "unit": "EGP",
+    "cta": "Order the printing on WhatsApp",
+    "note": "Printing is priced per sheet, binding per file. The final price is confirmed in the shop.",
+    "msgHdr": "Hello, I would like to print at Dream:",
+    "opts": [
+      {
+        "label": "B&W A4",
+        "rate": 1
+      },
+      {
+        "label": "Colour A4",
+        "rate": 3
+      }
+    ],
+    "binds": [
+      {
+        "label": "No binding",
+        "rate": 0
+      },
+      {
+        "label": "Spiral",
+        "rate": 25
+      },
+      {
+        "label": "Thermal",
+        "rate": 35
+      }
+    ]
   }
 }
