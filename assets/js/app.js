@@ -160,7 +160,7 @@
         '<nav class="nav" aria-label="Main">' + NAV.map(function (k) {
           return '<a href="' + href(k) + '"' + (page === k ? ' aria-current="page"' : "") + ">" + esc(t("nav." + k)) + "</a>";
         }).join("") + "</nav>" +
-        '<div class="top-end"><a class="tel num" dir="ltr" href="' + tel() + '">' + esc(C.phone || "") + "</a>" +
+        '<div class="top-end"><a class="tel num phn" dir="ltr" href="' + tel() + '">' + esc(C.phone || "") + "</a>" +
         '<button class="cartbtn" type="button" id="cartBtn" aria-label="' + esc(t("cart.h")) + '"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 7h12l-1.2 10.5a2 2 0 0 1-2 1.5H9.2a2 2 0 0 1-2-1.5z"/><path d="M9 7V5.5a3 3 0 0 1 6 0V7"/></svg><span class="badge num hide" id="cartCount">0</span></button>' +
         '<button class="lang" type="button" id="langBtn">' + (lang === "ar" ? "EN" : "ع") + "</button></div></div>";
       var lb = document.getElementById("langBtn");
@@ -178,7 +178,7 @@
           return '<a href="services.html">' + esc(x.t) + "</a>";
         }).join("") + "</div>" +
         '<div><h4>' + esc(t("foot.contactH")) + "</h4>" +
-        '<a class="num" dir="ltr" href="' + tel() + '">' + esc(C.phone || "") + "</a>" +
+        '<a class="num phn" dir="ltr" href="' + tel() + '">' + esc(C.phone || "") + "</a>" +
         '<a href="' + wa(t("js.waIntro")) + '" target="_blank" rel="noopener">WhatsApp</a>' +
         "<span>" + esc(t("contact.addr")) + "</span><span>" + esc(t("contact.hours.0.d")) + " · " + esc(t("contact.hours.0.t")) + "</span></div>" +
         '</div><div class="base"><span>© ' + new Date().getFullYear() + " " + esc(t("brand.nameAr")) + " — " + esc(t("foot.rights")) + "</span><span>" + esc(t("foot.demo")) + "</span></div></div>";
@@ -278,7 +278,7 @@
     return pageHead("contact") + '<section style="padding:34px 0 46px"><div class="wrap" style="display:grid;grid-template-columns:1fr 1fr;gap:36px">' +
       "<div>" +
       '<div style="padding:14px 0;border-bottom:1px solid var(--line)"><small style="font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)">' + esc(t("contact.addrH")) + '</small><b style="display:block;margin-top:5px;font-size:16.5px">' + esc(t("contact.addr")) + '</b><p style="font-size:13.5px;color:var(--muted);margin-top:4px">' + esc(t("contact.addrNote")) + "</p></div>" +
-      '<div style="padding:14px 0;border-bottom:1px solid var(--line)"><small style="font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)">' + esc(t("contact.phoneH")) + '</small><b style="display:block;margin-top:5px;font-size:16.5px"><a class="num" dir="ltr" href="' + tel() + '">' + esc(C.phone || "") + "</a></b>" +
+      '<div style="padding:14px 0;border-bottom:1px solid var(--line)"><small style="font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)">' + esc(t("contact.phoneH")) + '</small><b style="display:block;margin-top:5px;font-size:16.5px"><a class="num phn" dir="ltr" href="' + tel() + '">' + esc(C.phone || "") + "</a></b>" +
       '<p style="font-size:13.5px;color:var(--muted);margin-top:4px">' + esc(t("contact.phoneNote")) + "</p></div>" +
       '<div style="padding:14px 0;border-bottom:1px solid var(--line)"><small style="font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)">' + esc(t("contact.hoursH")) + "</small>" +
       (t("contact.hours") || []).map(function (h) { return '<div style="display:flex;justify-content:space-between;max-width:340px;font-size:14.5px;padding:4px 0"><span>' + esc(h.d) + "</span><b>" + esc(h.t) + "</b></div>"; }).join("") + "</div>" +
