@@ -50,7 +50,7 @@
     "</svg>";
   var TRUST = [
     { i: '<svg viewBox="0 0 24 24"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="18" r="1.6"/><circle cx="17" cy="18" r="1.6"/></svg>', a: "توصيل", b: "طلبات المدارس والشركات" },
-    { i: '<svg viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/><path d="M9 12h7M9 16h5"/></svg>', a: "فاتورة رسمية", b: "للشركات والمدارس" },
+    { i: '<svg viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/><path d="M9 12h7M9 16h5"/></svg>', a: "طلب واحد لكل الأصناف", b: "بدل رسالة لكل منتج" },
     { i: '<svg viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="13" rx="2"/><path d="M2 10h20M6 15h4"/></svg>', a: "دفع عند الاستلام", b: "كاش أو محفظة" }
   ].map(function (x) { return '<div><span class="ic">' + x.i + '</span><span><b>' + x.a + '</b><small>' + x.b + "</small></span></div>"; }).join("");
 
@@ -171,7 +171,7 @@
       foot.innerHTML = '<div class="wrap"><div class="cols">' +
         '<div><b style="font-family:var(--h);font-size:21px;color:var(--cream)">' + esc(t("brand.nameAr")) + "</b>" +
         '<p class="about">' + esc(t("foot.about")) + "</p>" +
-        '<span class="demo-tag">' + esc(t("foot.demo")) + "</span></div>" +
+        '<span class="demo-tag">' + esc(t("foot.demo")) + "</span>" + '<p class="demo-line">' + esc(t("foot.demoNote")) + "</p></div>" +
         '<div><h4>' + esc(t("foot.linksH")) + "</h4>" + NAV.map(function (k) { return '<a href="' + href(k) + '">' + esc(t("nav." + k)) + "</a>"; }).join("") +
         '<a href="case-study.html">' + (lang === "ar" ? "دراسة الحالة" : "Case study") + "</a></div>" +
         '<div><h4>' + esc(t("services.h")) + "</h4>" + (t("services.items") || []).slice(0, 4).map(function (x) {
@@ -221,7 +221,7 @@
       return '<button type="button" data-cat="' + esc(c.id) + '"' + (i === 0 ? ' class="on"' : "") + ">" + esc(c.label) + "<span>" + n + "</span></button>";
     }).join("");
     return '<section class="hero"><div class="wrap"><div class="hero-in"><div>' +
-      '<span class="eyebrow">' + esc(t("hero.kicker")) + "</span><h1>" + t("hero.h1") + "</h1>" +
+      '<span class="hero-top"><span class="eyebrow">' + esc(t("hero.kicker")) + '</span><span class="demo-badge">' + esc(t("hero.demoBadge")) + "</span></span><h1>" + t("hero.h1") + "</h1>" +
       '<p class="lead">' + esc(t("hero.lead")) + "</p>" +
       '<div class="hero-actions"><a class="btn" href="#catalogue">' + esc(t("cta.all")) + "</a>" +
       '<a class="btn btn-o" href="services.html">' + esc(t("cta.seeServices")) + "</a></div>" +
