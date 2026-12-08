@@ -49,9 +49,9 @@
     '<g transform="translate(352 40) rotate(7)"><rect width="128" height="44" rx="10" fill="#14392E"/><text x="64" y="28" text-anchor="middle" font-family="PlexAr,sans-serif" font-size="15" fill="#F2CBA9">أسعار معلنة</text></g>' +
     "</svg>";
   var TRUST = [
-    { i: '<svg viewBox="0 0 24 24"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="18" r="1.6"/><circle cx="17" cy="18" r="1.6"/></svg>', a: "توصيل", b: "طلبات المدارس والشركات" },
+    { i: '<svg viewBox="0 0 24 24"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="18" r="1.6"/><circle cx="17" cy="18" r="1.6"/></svg>', a: "طلبات المدارس والشركات", b: "بالكمية على واتساب" },
     { i: '<svg viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/><path d="M9 12h7M9 16h5"/></svg>', a: "طلب واحد لكل الأصناف", b: "بدل رسالة لكل منتج" },
-    { i: '<svg viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="13" rx="2"/><path d="M2 10h20M6 15h4"/></svg>', a: "دفع عند الاستلام", b: "كاش أو محفظة" }
+    { i: '<svg viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="13" rx="2"/><path d="M2 10h20M6 15h4"/></svg>', a: "الطلب على واتساب", b: "من غير تسجيل حساب" }
   ].map(function (x) { return '<div><span class="ic">' + x.i + '</span><span><b>' + x.a + '</b><small>' + x.b + "</small></span></div>"; }).join("");
 
 
